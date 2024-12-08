@@ -1,0 +1,3 @@
+**Welcome to the Deniz wiki!**
+
+The Deniz wiki is where all the documentation and information about the project is stored. The wiki is created by the founder of the Deniz free operating system project. What is Deniz? The **Deniz Operating System Project** is a project aimed to create a free and open source operating system. The project started its development in late 2024 but it is still in its development stages. Currently the file system includes several GUI apps and a lot of CLI/TUI apps. One of the most prestigious part of the file system is the VanKedisi browser.
